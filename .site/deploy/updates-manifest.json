@@ -3,6 +3,24 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-11-21---garth-dmg-animations",
+                        "title":  "2026-11-21 - Garth DMG Animations",
+                        "date":  "2026-11-21",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-21---garth-dmg-animations",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-20---my-oath-stone-arrived",
+                        "title":  "2026-11-20 - My Oath Stone Arrived",
+                        "date":  "2026-11-20",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-20---my-oath-stone-arrived",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-11-19---the-cron---from-conversation-to-first-edition",
                         "title":  "2026-11-19 - The Cron - From Conversation to First Edition",
                         "date":  "2026-11-19",
