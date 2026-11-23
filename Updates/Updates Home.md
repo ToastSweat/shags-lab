@@ -8,6 +8,7 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-11-22 - Garth DMG Food is Good|2026-11-22 - Garth DMG Food is Good]]
 - [[Updates/2026-11-21 - Garth DMG Animations|2026-11-21 - Garth DMG Animations]]
 - [[Updates/2026-11-20 - My Oath Stone Arrived|2026-11-20 - My Oath Stone Arrived]]
 - [[Updates/2026-11-19 - The Cron - From Conversation to First Edition|2026-11-19 - The Cron - From Conversation to First Edition]]
@@ -90,4 +91,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-11-21*
+*Last Updated: 2026-11-22*

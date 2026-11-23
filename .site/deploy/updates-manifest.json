@@ -3,6 +3,15 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-11-22---garth-dmg-food-is-good",
+                        "title":  "2026-11-22 - Garth DMG Food is Good",
+                        "date":  "2026-11-22",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-22---garth-dmg-food-is-good",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-11-21---garth-dmg-animations",
                         "title":  "2026-11-21 - Garth DMG Animations",
                         "date":  "2026-11-21",
