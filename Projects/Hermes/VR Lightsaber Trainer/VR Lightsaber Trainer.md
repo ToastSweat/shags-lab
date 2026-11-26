@@ -87,4 +87,4 @@ Placeholder![[checkpoint-axial-glance.png]]
 
 ## Related notes
 
-[[Projects/Hermes/Hermes Home|Hermes projects]] · [[Wiki/VR|VR]] · [[Wiki/Hermes Agent|Hermes Agent]]
+[[General Home|Hermes projects]] · [[Wiki/VR|VR]] · [[Wiki/Hermes Agent|Hermes Agent]]

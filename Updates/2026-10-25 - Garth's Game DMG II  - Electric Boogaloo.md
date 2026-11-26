@@ -4,7 +4,7 @@ date: 2026-10-25
 project: Garth's Game DMG
 publish: true
 ---
-![[image4.gif]]
+![[image4 1.gif]]
 
 What else can you say? A picture is worth 1000 words.
 

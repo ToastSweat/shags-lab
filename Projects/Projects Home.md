@@ -10,6 +10,7 @@ publish: true
 
 ### Active
 
+- [[Projects/General|General]] - last activity 2026-11-25
 - [[Projects/The Sith Order|The Sith Order]] - last activity 2026-11-20
 - [[Projects/My Mini Retro Television|My Mini Retro Television]] - last activity 2026-11-15
   - **active** - [[Projects/My Mini Retro Television/My Mini Retro Television Channels|My Mini Retro Television Channels]] - last activity 2026-11-09
@@ -66,4 +67,4 @@ publish: true
 
 - [[Projects/Reaper Drum Humanizer|REAPER Drum Humanizer]] - last activity 2026-09-18
 
-*Last Updated: 2026-11-20*
+*Last Updated: 2026-11-25*

@@ -6,7 +6,7 @@ publish: true
 ---
 Here is a quick update from yesterday. Everything animated, captured from the emulator.
 
-![[image.gif]]
+![[image 1.gif]]
 
 Now the minigames!
 Here is the food minigame title screen

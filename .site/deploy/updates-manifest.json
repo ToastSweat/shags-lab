@@ -3,6 +3,42 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-11-26---garth-dmg-pass-the-gas",
+                        "title":  "2026-11-26 - Garth DMG Pass the Gas",
+                        "date":  "2026-11-26",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-26---garth-dmg-pass-the-gas",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-25---sick",
+                        "title":  "2026-11-25 - Sick",
+                        "date":  "2026-11-25",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-25---sick",
+                        "projects":  [
+                                         "General"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-24---garth-dmg-catch-some-zzzs",
+                        "title":  "2026-11-24 - Garth DMG Catch Some ZZZs",
+                        "date":  "2026-11-24",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-24---garth-dmg-catch-some-zzzs",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-23---garth-dmg-simon-says",
+                        "title":  "2026-11-23 - Garth DMG Simon Says",
+                        "date":  "2026-11-23",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-23---garth-dmg-simon-says",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-11-22---garth-dmg-food-is-good",
                         "title":  "2026-11-22 - Garth DMG Food is Good",
                         "date":  "2026-11-22",

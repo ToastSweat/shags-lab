@@ -9,4 +9,4 @@ Placeholder
 
 ## Related notes
 
-[[Projects/Hermes/Hermes Home|Hermes projects]] · [[Wiki/Hermes Agent|Hermes Agent]]
+[[General Home|Hermes projects]] · [[Wiki/Hermes Agent|Hermes Agent]]

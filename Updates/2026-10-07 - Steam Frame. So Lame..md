@@ -29,4 +29,4 @@ After I get a little further along I'll start working with it to get to the goal
 
 ## Related projects
 
-- [[Projects/Hermes/Hermes Home|Hermes]]
+- [[General Home|Hermes]]

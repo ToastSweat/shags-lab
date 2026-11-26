@@ -16,15 +16,15 @@ Sure I could leave it here, but I want to publish this game, physical carts with
 
 So I redesigned the minigames and the home screen, i'm playing with color modes and effects and now I have something that is really motivating me to finish.
 
-![[image.gif]]
+![[image 1.gif]]
 
 Just adding a simple fade to the splash screen really adds a level of polish that made me know this was the right decision.
 
-![[image2.gif]]
+![[image2 1.gif]]
 
 I made really cool art for the Garth's room. It would be a shame to hide half of that art, if I didn't have to? Well, turns out I don't have to!
 
-![[image3.gif]]
+![[image3 1.gif]]
 
 That used all of the available tiles so, pop in the GUI background and wow, that frees up so many tiles.
 
