@@ -8,6 +8,9 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-11-29 - Garth DMG|2026-11-29 - Garth DMG]]
+- [[Updates/2026-11-28 - Thanksgiving|2026-11-28 - Thanksgiving]]
+- [[Updates/2026-11-27 - Garth DMG Joke Time|2026-11-27 - Garth DMG Joke Time]]
 - [[Updates/2026-11-26 - Garth DMG Pass the Gas|2026-11-26 - Garth DMG Pass the Gas]]
 - [[Updates/2026-11-25 - Sick|2026-11-25 - Sick]]
 - [[Updates/2026-11-24 - Garth DMG Catch Some ZZZs|2026-11-24 - Garth DMG Catch Some ZZZs]]
@@ -95,4 +98,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-11-26*
+*Last Updated: 2026-11-29*

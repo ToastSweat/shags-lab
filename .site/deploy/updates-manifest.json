@@ -3,6 +3,33 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-11-29---garth-dmg",
+                        "title":  "2026-11-29 - Garth DMG",
+                        "date":  "2026-11-29",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-29---garth-dmg",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-28---thanksgiving",
+                        "title":  "2026-11-28 - Thanksgiving",
+                        "date":  "2026-11-28",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-28---thanksgiving",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-27---garth-dmg-joke-time",
+                        "title":  "2026-11-27 - Garth DMG Joke Time",
+                        "date":  "2026-11-27",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-27---garth-dmg-joke-time",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-11-26---garth-dmg-pass-the-gas",
                         "title":  "2026-11-26 - Garth DMG Pass the Gas",
                         "date":  "2026-11-26",
