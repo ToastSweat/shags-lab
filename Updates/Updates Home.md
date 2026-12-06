@@ -8,6 +8,12 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-12-5 - Done. Yes.|2026-12-5 - Done. Yes.]]
+- [[Updates/2026-12-4 - Friday, Party|2026-12-4 - Friday, Party]]
+- [[Updates/2026-12-3 - Smokin' and a Not-So-Much Joking|2026-12-3 - Smokin' and a Not-So-Much Joking]]
+- [[Updates/2026-12-2 - I've seen this episode before|2026-12-2 - I've seen this episode before]]
+- [[Updates/2026-12-1 - Work Work Work Work Work|2026-12-1 - Work Work Work Work Work]]
+- [[Updates/2026-11-30 - Jokesmithing|2026-11-30 - Jokesmithing]]
 - [[Updates/2026-11-29 - Garth DMG|2026-11-29 - Garth DMG]]
 - [[Updates/2026-11-28 - Thanksgiving|2026-11-28 - Thanksgiving]]
 - [[Updates/2026-11-27 - Garth DMG Joke Time|2026-11-27 - Garth DMG Joke Time]]
@@ -98,4 +104,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-11-29*
+*Last Updated: 2026-12-05*

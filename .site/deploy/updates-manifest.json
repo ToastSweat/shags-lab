@@ -3,6 +3,60 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-12-5---done.-yes.",
+                        "title":  "2026-12-5 - Done. Yes.",
+                        "date":  "2026-12-05",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-5---done.-yes.",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-4---friday,-party",
+                        "title":  "2026-12-4 - Friday, Party",
+                        "date":  "2026-12-05",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-4---friday,-party",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-3---smokin\u0027-and-a-not-so-much-joking",
+                        "title":  "2026-12-3 - Smokin\u0027 and a Not-So-Much Joking",
+                        "date":  "2026-12-03",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-3---smokin\u0027-and-a-not-so-much-joking",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-2---i\u0027ve-seen-this-episode-before",
+                        "title":  "2026-12-2 - I\u0027ve seen this episode before",
+                        "date":  "2026-12-02",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-2---i\u0027ve-seen-this-episode-before",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-1---work-work-work-work-work",
+                        "title":  "2026-12-1 - Work Work Work Work Work",
+                        "date":  "2026-12-01",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-1---work-work-work-work-work",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-11-30---jokesmithing",
+                        "title":  "2026-11-30 - Jokesmithing",
+                        "date":  "2026-11-30",
+                        "url":  "https://helvete.pizza/lab/updates/2026-11-30---jokesmithing",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-11-29---garth-dmg",
                         "title":  "2026-11-29 - Garth DMG",
                         "date":  "2026-11-29",
