@@ -8,6 +8,14 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-12-12 - Lang808 Lexicon|2026-12-12 - Lang808 Lexicon]]
+- [[Updates/2026-12-11 - Hangout Lines Will Be Finished|2026-12-11 - Hangout Lines Will Be Finished]]
+- [[Updates/2026-12-10 - Still Not Done|2026-12-10 - Still Not Done]]
+- [[Updates/2026-12-9 - Okay, I'm Going to Be A Crazy Person Now|2026-12-9 - Okay, I'm Going to Be A Crazy Person Now]]
+- [[Updates/2026-12-8 - The Sith Order Website|2026-12-8 - The Sith Order Website]]
+- [[Updates/2026-12-7 - Decent Progress on Dialogue|2026-12-7 - Decent Progress on Dialogue]]
+- [[Updates/2026-12-6.2 - Star Wars Battlefront II Server Done... For Now|2026-12-6.2 - Star Wars Battlefront II Server Done... For Now]]
+- [[Updates/2026-12-6.1 - Oh Yah, Plus 250 More.|2026-12-6.1 - Oh Yah, Plus 250 More.]]
 - [[Updates/2026-12-5 - Done. Yes.|2026-12-5 - Done. Yes.]]
 - [[Updates/2026-12-4 - Friday, Party|2026-12-4 - Friday, Party]]
 - [[Updates/2026-12-3 - Smokin' and a Not-So-Much Joking|2026-12-3 - Smokin' and a Not-So-Much Joking]]
@@ -104,4 +112,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-12-05*
+*Last Updated: 2026-12-12*

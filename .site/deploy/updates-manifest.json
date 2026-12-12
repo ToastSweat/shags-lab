@@ -3,6 +3,78 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-12-12---lang808-lexicon",
+                        "title":  "2026-12-12 - Lang808 Lexicon",
+                        "date":  "2026-12-12",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-12---lang808-lexicon",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-11---hangout-lines-will-be-finished",
+                        "title":  "2026-12-11 - Hangout Lines Will Be Finished",
+                        "date":  "2026-12-11",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-11---hangout-lines-will-be-finished",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-10---still-not-done",
+                        "title":  "2026-12-10 - Still Not Done",
+                        "date":  "2026-12-10",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-10---still-not-done",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-9---okay,-i\u0027m-going-to-be-a-crazy-person-now",
+                        "title":  "2026-12-9 - Okay, I\u0027m Going to Be A Crazy Person Now",
+                        "date":  "2026-12-09",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-9---okay,-i\u0027m-going-to-be-a-crazy-person-now",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-8---the-sith-order-website",
+                        "title":  "2026-12-8 - The Sith Order Website",
+                        "date":  "2026-12-08",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-8---the-sith-order-website",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-7---decent-progress-on-dialogue",
+                        "title":  "2026-12-7 - Decent Progress on Dialogue",
+                        "date":  "2026-12-07",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-7---decent-progress-on-dialogue",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-6.2---star-wars-battlefront-ii-server-done...-for-now",
+                        "title":  "2026-12-6.2 - Star Wars Battlefront II Server Done... For Now",
+                        "date":  "2026-12-05",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-6.2---star-wars-battlefront-ii-server-done...-for-now",
+                        "projects":  [
+                                         "Star Wars Battlefront II Dedicated Server"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-6.1---oh-yah,-plus-250-more.",
+                        "title":  "2026-12-6.1 - Oh Yah, Plus 250 More.",
+                        "date":  "2026-12-05",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-6.1---oh-yah,-plus-250-more.",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-12-5---done.-yes.",
                         "title":  "2026-12-5 - Done. Yes.",
                         "date":  "2026-12-05",
