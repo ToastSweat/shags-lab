@@ -8,6 +8,7 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-12-13 - Sith Book Run and Garth's Game is Still Going|2026-12-13 - Sith Book Run and Garth's Game is Still Going]]
 - [[Updates/2026-12-12 - Lang808 Lexicon|2026-12-12 - Lang808 Lexicon]]
 - [[Updates/2026-12-11 - Hangout Lines Will Be Finished|2026-12-11 - Hangout Lines Will Be Finished]]
 - [[Updates/2026-12-10 - Still Not Done|2026-12-10 - Still Not Done]]
@@ -112,4 +113,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-12-12*
+*Last Updated: 2026-12-13*

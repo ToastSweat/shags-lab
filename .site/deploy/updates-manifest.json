@@ -3,6 +3,16 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-12-13---sith-book-run-and-garth\u0027s-game-is-still-going",
+                        "title":  "2026-12-13 - Sith Book Run and Garth\u0027s Game is Still Going",
+                        "date":  "2026-12-13",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-13---sith-book-run-and-garth\u0027s-game-is-still-going",
+                        "projects":  [
+                                         "The Sith Order",
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-12-12---lang808-lexicon",
                         "title":  "2026-12-12 - Lang808 Lexicon",
                         "date":  "2026-12-12",
