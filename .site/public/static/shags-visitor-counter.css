@@ -1,3 +1,5 @@
+.page-listing[data-shags-custom-home] { display: none !important; }
+
 .shags-lab-visitor-counter {
   display: flex;
   align-items: baseline;
