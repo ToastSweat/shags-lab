@@ -3,6 +3,168 @@
     "siteBase":  "https://helvete.pizza/lab",
     "updates":  [
                     {
+                        "id":  "updates/2026-12-31---bah-humbug",
+                        "title":  "2026-12-31 - Bah Humbug",
+                        "date":  "2026-12-29",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-31---bah-humbug",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-30---emotions-rule-some-people",
+                        "title":  "2026-12-30 - Emotions Rule Some People",
+                        "date":  "2026-12-29",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-30---emotions-rule-some-people",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-29---guitar-nameplates",
+                        "title":  "2026-12-29 - Guitar Nameplates",
+                        "date":  "2026-12-29",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-29---guitar-nameplates",
+                        "projects":  [
+                                         "Guitar Case Nameplates"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-28---oh-no,-back-to-work",
+                        "title":  "2026-12-28 - Oh No, Back to Work",
+                        "date":  "2026-12-28",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-28---oh-no,-back-to-work",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-27---recovery-2",
+                        "title":  "2026-12-27 - Recovery 2",
+                        "date":  "2026-12-27",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-27---recovery-2",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-26---recovery",
+                        "title":  "2026-12-26 - Recovery",
+                        "date":  "2026-12-26",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-26---recovery",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-25---happy-new-guitar-day",
+                        "title":  "2026-12-25 - Happy New Guitar Day",
+                        "date":  "2026-12-25",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-25---happy-new-guitar-day",
+                        "projects":  [
+                                         "Multi Theft Auto"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-24---mta-lab-day-4",
+                        "title":  "2026-12-24 - MTA Lab Day 4",
+                        "date":  "2026-12-24",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-24---mta-lab-day-4",
+                        "projects":  [
+                                         "Multi Theft Auto"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-23---mta-lab-day-3",
+                        "title":  "2026-12-23 - MTA Lab Day 3",
+                        "date":  "2026-12-23",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-23---mta-lab-day-3",
+                        "projects":  [
+                                         "Multi Theft Auto"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-22---mta-lab-day-2",
+                        "title":  "2026-12-22 - MTA Lab Day 2",
+                        "date":  "2026-12-22",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-22---mta-lab-day-2",
+                        "projects":  [
+                                         "Multi Theft Auto"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-21---multi-theft-auto-lab",
+                        "title":  "2026-12-21 - Multi Theft Auto Lab",
+                        "date":  "2026-12-21",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-21---multi-theft-auto-lab",
+                        "projects":  [
+                                         "Multi Theft Auto"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-20---long-drive,-longer-book",
+                        "title":  "2026-12-20 - Long Drive, Longer Book",
+                        "date":  "2026-12-20",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-20---long-drive,-longer-book",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-19---just-a-little-distraction-or-3",
+                        "title":  "2026-12-19 - Just a Little Distraction or 3",
+                        "date":  "2026-12-19",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-19---just-a-little-distraction-or-3",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-18---order-and-strife",
+                        "title":  "2026-12-18 - Order and Strife",
+                        "date":  "2026-12-18",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-18---order-and-strife",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-17---new-game-screen",
+                        "title":  "2026-12-17 - New Game Screen",
+                        "date":  "2026-12-17",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-17---new-game-screen",
+                        "projects":  [
+                                         "Garth\u0027s Game DMG"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-16---big-nope",
+                        "title":  "2026-12-16 - Big Nope",
+                        "date":  "2026-12-16",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-16---big-nope",
+                        "projects":  [
+
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-15---a-delivery-job-for-a-san-andreas-roleplaying-server",
+                        "title":  "2026-12-15 - A Delivery Job for A San Andreas Roleplaying Server",
+                        "date":  "2026-12-15",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-15---a-delivery-job-for-a-san-andreas-roleplaying-server",
+                        "projects":  [
+                                         "Helvete Roleplay Group"
+                                     ]
+                    },
+                    {
+                        "id":  "updates/2026-12-14---sith",
+                        "title":  "2026-12-14 - Sith",
+                        "date":  "2026-12-14",
+                        "url":  "https://helvete.pizza/lab/updates/2026-12-14---sith",
+                        "projects":  [
+                                         "The Sith Order"
+                                     ]
+                    },
+                    {
                         "id":  "updates/2026-12-13---sith-book-run-and-garth\u0027s-game-is-still-going",
                         "title":  "2026-12-13 - Sith Book Run and Garth\u0027s Game is Still Going",
                         "date":  "2026-12-13",

@@ -8,6 +8,24 @@ publish: true
 
 ## Latest Updates
 
+- [[Updates/2026-12-31 - Bah Humbug|2026-12-31 - Bah Humbug]]
+- [[Updates/2026-12-30 - Emotions Rule Some People|2026-12-30 - Emotions Rule Some People]]
+- [[Updates/2026-12-29 - Guitar Nameplates|2026-12-29 - Guitar Nameplates]]
+- [[Updates/2026-12-28 - Oh No, Back to Work|2026-12-28 - Oh No, Back to Work]]
+- [[Updates/2026-12-27 - Recovery 2|2026-12-27 - Recovery 2]]
+- [[Updates/2026-12-26 - Recovery|2026-12-26 - Recovery]]
+- [[Updates/2026-12-25 - Happy New Guitar Day|2026-12-25 - Happy New Guitar Day]]
+- [[Updates/2026-12-24 - MTA Lab Day 4|2026-12-24 - MTA Lab Day 4]]
+- [[Updates/2026-12-23 - MTA Lab Day 3|2026-12-23 - MTA Lab Day 3]]
+- [[Updates/2026-12-22 - MTA Lab Day 2|2026-12-22 - MTA Lab Day 2]]
+- [[Updates/2026-12-21 - Multi Theft Auto Lab|2026-12-21 - Multi Theft Auto Lab]]
+- [[Updates/2026-12-20 - Long Drive, Longer Book|2026-12-20 - Long Drive, Longer Book]]
+- [[Updates/2026-12-19 - Just a Little Distraction or 3|2026-12-19 - Just a Little Distraction or 3]]
+- [[Updates/2026-12-18 - Order and Strife|2026-12-18 - Order and Strife]]
+- [[Updates/2026-12-17 - New Game Screen|2026-12-17 - New Game Screen]]
+- [[Updates/2026-12-16 - Big Nope|2026-12-16 - Big Nope]]
+- [[Updates/2026-12-15 - A Delivery Job for A San Andreas Roleplaying Server|2026-12-15 - A Delivery Job for A San Andreas Roleplaying Server]]
+- [[Updates/2026-12-14 - Sith|2026-12-14 - Sith]]
 - [[Updates/2026-12-13 - Sith Book Run and Garth's Game is Still Going|2026-12-13 - Sith Book Run and Garth's Game is Still Going]]
 - [[Updates/2026-12-12 - Lang808 Lexicon|2026-12-12 - Lang808 Lexicon]]
 - [[Updates/2026-12-11 - Hangout Lines Will Be Finished|2026-12-11 - Hangout Lines Will Be Finished]]
@@ -113,4 +131,4 @@ publish: true
 - [[Updates/2026-09-17 - I Built A Booru Librarian|2026-09-17 - I Built A Booru Librarian]]
 - [[Updates/2026-09-16 - I Made A Custom Driver|2026-09-16 - I Made A Custom Driver]]
 
-*Last Updated: 2026-12-13*
+*Last Updated: 2026-12-29*

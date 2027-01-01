@@ -1,7 +1,6 @@
 ## General
 * rule34 bot
 	* hide window, move to system or both
-	* fix broken preview
 
 * cosmic raven records
 	* fade out, or outro
